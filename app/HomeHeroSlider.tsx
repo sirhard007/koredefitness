@@ -37,7 +37,7 @@ export default function HomeHeroSlider() {
   const touchStart = useRef<{ x: number; y: number } | null>(null);
 
   useEffect(() => {
-    const timer = window.setInterval(() => setActive((current) => (current + 1) % slides.length), 6500);
+    const timer = window.setInterval(() => setActive((current) => (current + 1) % slides.length), 8000);
     return () => window.clearInterval(timer);
   }, []);
 
